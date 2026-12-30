@@ -1,35 +1,10 @@
-# 🚗 Car Rental MERN Stack Project
+# MERN Car Rental System — companion copy
 
-## 🌐 Live Demo
-Frontend: https://your-vercel-link  
-Backend: https://your-render-link  
+This repository contains another copy of the car rental frontend and the backend Git reference.
 
-## 🛠 Tech Stack
-- React (Vite)
-- Node.js
-- Express
-- MongoDB Atlas
-- ImageKit
-- JWT Authentication
-- Tailwind CSS
+For the main project overview, features, and setup instructions, see [Car-Rental-Full-Project](https://github.com/Adityacodes07/Car-Rental-Full-Project).
 
-## ✨ Features
-- User authentication
-- Owner role system
-- Add / Delete / Toggle cars
-- Date-based availability search
-- Booking management
-- Owner dashboard
-- Image upload with ImageKit
+The frontend source is in `client/`. The backend source is not included as a regular directory in this repository. This copy is retained for reference.
 
-## 📦 Installation
-
-Backend:
-cd Server
-npm install
-npm start
-
-Frontend:
-cd Client
-npm install
-npm run dev
+---
+Built by [Aditya Kewat](https://github.com/Adityacodes07).
